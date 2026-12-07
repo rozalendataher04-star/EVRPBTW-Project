@@ -1,0 +1,6 @@
+data/*.zip
+data/extracted/
+EVRPBTW_Project/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
