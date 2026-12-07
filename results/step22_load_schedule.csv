@@ -1,0 +1,26 @@
+Vehicle,Customer,Type,Signed Demand,Arrival Time,Ready Time,Due Time,Load Before Service,Load After Service,Within Time Window,Capacity Valid
+1,C2,Linehaul,-7.0,18,18.0,166.0,79,72,True,True
+1,C23,Linehaul,-29.0,94,94.0,274.0,72,43,True,True
+1,C25,Linehaul,-6.0,123,69.0,183.0,43,37,True,True
+1,C4,Linehaul,-19.0,753,753.0,831.0,37,18,True,True
+1,C22,Linehaul,-18.0,778,765.0,885.0,18,0,True,True
+1,C15,Backhaul,8.0,861,861.0,959.0,0,8,True,True
+3,C5,Linehaul,-26.0,21,21.0,182.0,94,68,True,True
+3,C8,Linehaul,-9.0,71,71.0,195.0,68,59,True,True
+3,C7,Linehaul,-5.0,94,32.0,110.0,59,54,True,True
+3,C19,Linehaul,-17.0,233,233.0,363.0,54,37,True,True
+3,C10,Linehaul,-16.0,585,585.0,691.0,37,21,True,True
+3,C11,Linehaul,-12.0,701,701.0,821.0,21,9,True,True
+3,C20,Linehaul,-9.0,736,679.0,769.0,9,0,True,True
+4,C1,Linehaul,-10.0,16,16.0,102.0,10,0,True,True
+4,C9,Backhaul,16.0,558,558.0,700.0,0,16,True,True
+4,C3,Backhaul,13.0,737,737.0,945.0,16,29,True,True
+4,C24,Backhaul,3.0,802,802.0,912.0,29,32,True,True
+4,C12,Backhaul,19.0,850,850.0,934.0,32,51,True,True
+5,C21,Backhaul,11.0,67,67.0,213.0,0,11,True,True
+5,C18,Backhaul,12.0,403,403.0,513.0,11,23,True,True
+5,C6,Backhaul,3.0,556,556.0,708.0,23,26,True,True
+6,C13,Linehaul,-23.0,12,12.0,133.0,64,41,True,True
+6,C14,Linehaul,-20.0,174,174.0,304.0,41,21,True,True
+6,C16,Linehaul,-19.0,527,527.0,665.0,21,2,True,True
+6,C17,Linehaul,-2.0,750,750.0,854.0,2,0,True,True

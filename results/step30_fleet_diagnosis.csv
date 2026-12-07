@@ -1,0 +1,8 @@
+Fleet limit,Precedence,First-solution strategy,Result,Distance,Vehicles used
+3,False,FIRST_UNBOUND_MIN_VALUE,no solution in 10s,,
+4,False,FIRST_UNBOUND_MIN_VALUE,solution found,480.655,4.0
+3,True,FIRST_UNBOUND_MIN_VALUE,no solution in 10s,,
+4,True,PARALLEL_CHEAPEST_INSERTION,no solution in 10s,,
+4,True,PATH_CHEAPEST_ARC,no solution in 10s,,
+4,True,FIRST_UNBOUND_MIN_VALUE,solution found,526.306,4.0
+5,True,PARALLEL_CHEAPEST_INSERTION,solution found,520.203,5.0

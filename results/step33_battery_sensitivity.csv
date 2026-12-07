@@ -1,0 +1,6 @@
+Battery Q,Feasible,Distance,Vehicles,Recharge stops,Energy recharged,Charging time,Longest route,All served,Violations
+187.86,True,520.203,5,0,0.0,0.0,140.7,True,0
+120.0,True,521.886,5,2,32.2,5.2,142.4,True,0
+100.0,True,522.965,5,2,73.3,11.7,143.5,True,0
+80.0,True,524.495,5,4,132.2,21.2,141.2,True,0
+60.0,True,535.924,6,7,221.8,35.5,136.4,True,0

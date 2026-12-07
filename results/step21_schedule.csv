@@ -1,0 +1,26 @@
+Vehicle,Customer,Type,Arrival,Ready,Due,Within Window
+1,C2,Linehaul,18,18.0,166.0,True
+1,C23,Linehaul,94,94.0,274.0,True
+1,C25,Linehaul,123,69.0,183.0,True
+1,C4,Linehaul,753,753.0,831.0,True
+1,C22,Linehaul,778,765.0,885.0,True
+1,C15,Backhaul,861,861.0,959.0,True
+3,C5,Linehaul,21,21.0,182.0,True
+3,C8,Linehaul,71,71.0,195.0,True
+3,C7,Linehaul,94,32.0,110.0,True
+3,C19,Linehaul,233,233.0,363.0,True
+3,C10,Linehaul,585,585.0,691.0,True
+3,C11,Linehaul,701,701.0,821.0,True
+3,C20,Linehaul,736,679.0,769.0,True
+4,C1,Linehaul,16,16.0,102.0,True
+4,C9,Backhaul,558,558.0,700.0,True
+4,C3,Backhaul,737,737.0,945.0,True
+4,C24,Backhaul,802,802.0,912.0,True
+4,C12,Backhaul,850,850.0,934.0,True
+5,C21,Backhaul,67,67.0,213.0,True
+5,C18,Backhaul,403,403.0,513.0,True
+5,C6,Backhaul,556,556.0,708.0,True
+6,C13,Linehaul,12,12.0,133.0,True
+6,C14,Linehaul,174,174.0,304.0,True
+6,C16,Linehaul,527,527.0,665.0,True
+6,C17,Linehaul,750,750.0,854.0,True

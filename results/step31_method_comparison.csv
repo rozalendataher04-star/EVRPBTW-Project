@@ -1,0 +1,8 @@
+Method,Type,Feasible,Unserved customers,Distance,Vehicles used,TW viol.,Prec. viol.,Arcs beyond battery Q (info only),Runtime (s),Gap to best (%)
+Greedy nearest-neighbour (distance rule),Rule-based heuristic,False,4,,6,0,0,0,0.0,
+Time-oriented nearest-neighbour (Solomon-type),Rule-based heuristic,True,0,753.32,3,0,0,12,0.0,44.81
+OR-Tools: PATH_CHEAPEST_ARC only,OR-Tools (construction),True,0,526.65,4,0,0,1,0.06,1.24
+OR-Tools: PARALLEL_CHEAPEST_INSERTION only,OR-Tools (construction),True,0,537.729,4,0,0,2,0.06,3.37
+OR-Tools: PCI + Guided Local Search,OR-Tools (metaheuristic),True,0,520.203,5,0,0,0,20.0,0.0
+OR-Tools: PCI + Tabu Search,OR-Tools (metaheuristic),True,0,531.281,5,0,0,0,3.42,2.13
+OR-Tools: PCI + Simulated Annealing,OR-Tools (metaheuristic),True,0,526.65,4,0,0,1,20.0,1.24

@@ -1,0 +1,7 @@
+Vehicle,Route,Customers,Distance,Initial Load,Final Load,Precedence Valid
+1,D0 -> C2 -> C23 -> C25 -> C4 -> C22 -> C15 -> D0,6,129.719,79,8,True
+2,D0 -> D0,0,0.0,0,0,True
+3,D0 -> C5 -> C8 -> C7 -> C19 -> C10 -> C11 -> C20 -> D0,7,140.734,94,0,True
+4,D0 -> C1 -> C9 -> C3 -> C24 -> C12 -> D0,5,92.178,10,51,True
+5,D0 -> C21 -> C18 -> C6 -> D0,3,72.404,0,26,True
+6,D0 -> C13 -> C14 -> C16 -> C17 -> D0,4,85.167,64,0,True

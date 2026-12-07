@@ -1,0 +1,11 @@
+,0
+instance,r201_C25B3.csv
+customers,25
+linehaul,17
+backhaul,8
+charging_stations,21
+battery_Q,187.86
+cargo_C,1000
+best_distance,520.203
+best_method,OR-Tools: PCI + Guided Local Search
+best_heuristic_distance,753.32

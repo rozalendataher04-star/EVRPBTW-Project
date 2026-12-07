@@ -1,0 +1,3 @@
+Model,Total Distance,Vehicles Used,Customers Visited,All Customers Visited Once,Precedence Violations
+STEP 21: Absolute-demand capacity approximation,520.202,5,25,True,0
+STEP 22: Signed-demand dynamic capacity,520.202,5,25,True,0
